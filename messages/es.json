@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "practiceAreas": "Áreas de Práctica",
+    "about": "Nosotros",
+    "process": "Proceso",
+    "faq": "Preguntas",
+    "attorneys": "Abogados",
+    "blog": "Blog",
+    "consultation": "Consulta Gratis"
+  },
+  "hero": {
+    "consultationBtn": "Solicitar Consulta Gratuita",
+    "call": "Llamar"
+  },
+  "consultation": {
+    "title": "Solicitar una Consulta",
+    "subtitle": "Complete el formulario y nos pondremos en contacto en un día hábil."
+  },
+  "form": {
+    "fullName": "Nombre Completo",
+    "namePlaceholder": "María García",
+    "email": "Correo Electrónico",
+    "emailPlaceholder": "maria@ejemplo.com",
+    "phone": "Número de Teléfono",
+    "phonePlaceholder": "(555) 555-5555",
+    "caseType": "Tipo de Caso",
+    "selectOption": "Seleccione una opción",
+    "personalInjury": "Lesiones Personales",
+    "carAccident": "Accidente de Auto",
+    "criminalDefense": "Defensa Criminal",
+    "duiDwi": "DUI / Manejo Ebrio",
+    "other": "Otro",
+    "message": "Mensaje (opcional)",
+    "messagePlaceholder": "Describa brevemente su situación...",
+    "submit": "Enviar Solicitud",
+    "submitting": "Enviando…",
+    "successTitle": "¡Solicitud recibida!",
+    "successBody": "Nos pondremos en contacto en un día hábil. Llámenos si necesita ayuda inmediata."
+  },
+  "practiceAreas": {
+    "eyebrow": "Áreas de Práctica",
+    "heading": "Servicios legales diseñados para claridad y resultados.",
+    "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum id ligula porta felis euismod semper.",
+    "learnMore": "Saber Más"
+  },
+  "about": {
+    "eyebrow": "Sobre el Bufete",
+    "imagePlaceholder": "Imagen de oficina legal profesional"
+  },
+  "process": {
+    "eyebrow": "Nuestro Proceso",
+    "heading": "Pasos simples para un flujo legal profesional.",
+    "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ullamcorper nulla non metus."
+  },
+  "faq": {
+    "eyebrow": "Preguntas Frecuentes",
+    "heading": "Preguntas que hacen nuestros clientes.",
+    "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  "caseResults": {
+    "eyebrow": "Resultados",
+    "heading": "Resultados comprobados para nuestros clientes.",
+    "disclaimer": "Los resultados pasados no garantizan resultados futuros. Cada caso es único."
+  },
+  "awards": {
+    "eyebrow": "Reconocimientos",
+    "heading": "Reconocidos por clientes y colegas."
+  },
+  "cta": {
+    "heading": "¿Listo para luchar por el resultado que merece?",
+    "body": "Contacte a un equipo legal preparado para actuar rápido, comunicar claro y luchar estratégicamente.",
+    "button": "Agendar una Consulta"
+  },
+  "secondCta": {
+    "eyebrow": "Revisión de Caso Gratis",
+    "namePlaceholder": "Su nombre",
+    "phonePlaceholder": "Su número de teléfono",
+    "situationLabel": "¿Qué sucedió?",
+    "situationPlaceholder": "Descripción breve de su situación...",
+    "submit": "Obtener Mi Evaluación Gratis"
+  },
+  "attorneys": {
+    "eyebrow": "Nuestro Equipo",
+    "heading": "Conozca a los abogados que luchan por usted.",
+    "subheading": "Profesionales legales experimentados dedicados a su caso.",
+    "viewProfile": "Ver Perfil",
+    "backToAttorneys": "← Volver a abogados",
+    "specialties": "Áreas de Práctica",
+    "barMemberships": "Colegio de Abogados",
+    "education": "Educación"
+  },
+  "blog": {
+    "eyebrow": "Información Legal",
+    "heading": "Artículos y recursos para nuestros clientes.",
+    "subheading": "Manténgase informado con consejos legales y noticias del bufete.",
+    "readMore": "Leer Artículo",
+    "backToBlog": "← Volver al blog",
+    "publishedOn": "Publicado",
+    "noPosts": "No hay artículos publicados aún. Vuelva pronto."
+  },
+  "practiceAreaPage": {
+    "backToAreas": "← Todas las Áreas de Práctica",
+    "consultationCta": "Agendar Consulta Gratis"
+  },
+  "cookie": {
+    "message": "Usamos cookies para mejorar su experiencia y analizar el tráfico del sitio.",
+    "learnMore": "Más información",
+    "acceptAll": "Aceptar Todo",
+    "essentialOnly": "Solo Esenciales"
+  },
+  "footer": {
+    "practiceAreas": "Áreas de Práctica",
+    "contact": "Contacto",
+    "officeHours": "Horario de Oficina"
+  }
+}

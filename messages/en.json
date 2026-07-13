@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "practiceAreas": "Practice Areas",
+    "about": "About",
+    "process": "Process",
+    "faq": "FAQ",
+    "attorneys": "Attorneys",
+    "blog": "Blog",
+    "consultation": "Free Consultation"
+  },
+  "hero": {
+    "consultationBtn": "Request a Free Consultation",
+    "call": "Call"
+  },
+  "consultation": {
+    "title": "Request a Consultation",
+    "subtitle": "Fill out the form and we'll be in touch within one business day."
+  },
+  "form": {
+    "fullName": "Full Name",
+    "namePlaceholder": "Jane Doe",
+    "email": "Email Address",
+    "emailPlaceholder": "jane@example.com",
+    "phone": "Phone Number",
+    "phonePlaceholder": "(555) 555-5555",
+    "caseType": "Case Type",
+    "selectOption": "Select an option",
+    "personalInjury": "Personal Injury",
+    "carAccident": "Car Accident",
+    "criminalDefense": "Criminal Defense",
+    "duiDwi": "DUI / DWI",
+    "other": "Other",
+    "message": "Message (optional)",
+    "messagePlaceholder": "Briefly describe your situation...",
+    "submit": "Submit Request",
+    "submitting": "Sending…",
+    "successTitle": "Request received!",
+    "successBody": "We'll be in touch within one business day. Call us if you need immediate assistance."
+  },
+  "practiceAreas": {
+    "eyebrow": "Practice Areas",
+    "heading": "Legal service pages built for clarity and conversion.",
+    "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum id ligula porta felis euismod semper.",
+    "learnMore": "Learn More"
+  },
+  "about": {
+    "eyebrow": "About the Firm",
+    "imagePlaceholder": "Professional law office placeholder"
+  },
+  "process": {
+    "eyebrow": "Our Process",
+    "heading": "Simple steps for a professional legal website flow.",
+    "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ullamcorper nulla non metus auctor fringilla."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "heading": "Frequently asked questions.",
+    "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  "caseResults": {
+    "eyebrow": "Results",
+    "heading": "Proven results for our clients.",
+    "disclaimer": "Past results do not guarantee future outcomes. Each case is unique."
+  },
+  "awards": {
+    "eyebrow": "Recognition",
+    "heading": "Trusted by clients, recognized by peers."
+  },
+  "cta": {
+    "heading": "Ready to fight for the outcome you deserve?",
+    "body": "Contact a legal team prepared to move quickly, communicate clearly, and fight strategically.",
+    "button": "Schedule a Consultation"
+  },
+  "secondCta": {
+    "eyebrow": "Free Case Review",
+    "namePlaceholder": "Your name",
+    "phonePlaceholder": "Your phone number",
+    "situationLabel": "What happened?",
+    "situationPlaceholder": "Brief description of your situation...",
+    "submit": "Get My Free Evaluation"
+  },
+  "attorneys": {
+    "eyebrow": "Our Team",
+    "heading": "Meet the attorneys fighting for you.",
+    "subheading": "Experienced legal professionals dedicated to your case.",
+    "viewProfile": "View Profile",
+    "backToAttorneys": "← Back to attorneys",
+    "specialties": "Practice Areas",
+    "barMemberships": "Bar Memberships",
+    "education": "Education"
+  },
+  "blog": {
+    "eyebrow": "Legal Insights",
+    "heading": "Articles & resources for our clients.",
+    "subheading": "Stay informed with legal tips and firm news.",
+    "readMore": "Read Article",
+    "backToBlog": "← Back to blog",
+    "publishedOn": "Published",
+    "noPosts": "No articles published yet. Check back soon."
+  },
+  "practiceAreaPage": {
+    "backToAreas": "← All Practice Areas",
+    "consultationCta": "Schedule a Free Consultation"
+  },
+  "cookie": {
+    "message": "We use cookies to improve your experience and analyze site traffic.",
+    "learnMore": "Learn more",
+    "acceptAll": "Accept All",
+    "essentialOnly": "Essential Only"
+  },
+  "footer": {
+    "practiceAreas": "Practice Areas",
+    "contact": "Contact",
+    "officeHours": "Office Hours"
+  }
+}

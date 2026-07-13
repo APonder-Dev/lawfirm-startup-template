@@ -1,0 +1,34 @@
+import { sanityClient } from '@/sanity/client'
+import {
+  siteSettingsQuery,
+  practiceAreasQuery,
+  faqsQuery,
+  caseResultsQuery,
+} from '@/sanity/queries'
+import { fallbackData } from './fallback-data'
+import type { SiteData } from '@/types'
+
+export async function getSiteData(): Promise<SiteData> {
+  if (!sanityClient) return fallbackData
+
+  try {
+    const [settings, practiceAreas, faqs, caseResults] = await Promise.all([
+      sanityClient.fetch(siteSettingsQuery),
+      sanityClient.fetch(practiceAreasQuery),
+      sanityClient.fetch(faqsQuery),
+      sanityClient.fetch(caseResultsQuery),
+    ])
+
+    if (!settings) return fallbackData
+
+    return {
+      ...fallbackData,
+      ...settings,
+      practiceAreas: practiceAreas?.length ? practiceAreas : fallbackData.practiceAreas,
+      faqs: faqs?.length ? faqs : fallbackData.faqs,
+      caseResults: caseResults?.length ? caseResults : fallbackData.caseResults,
+    }
+  } catch {
+    return fallbackData
+  }
+}
